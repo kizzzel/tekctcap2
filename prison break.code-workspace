@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../prison break"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "tekct"
+	}
+}
