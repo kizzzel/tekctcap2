@@ -51,6 +51,32 @@ input {
     color: aliceblue;
     font-size: 20px;
     border-radius: 8px;
+    padding: 1%;
+}
+
+textarea {
+    background-color: #1F1F1F;
+    width:60%;
+    height: 300px;
+    border: none;
+    outline: none;
+    color: aliceblue;
+    font-size: 20px;
+    border-radius: 8px;
+    resize: none;
+    padding: 1%;
+}
+
+button {
+    background-color: #1F1F1F;
+    width:40%;
+    height: 50px;
+    border: none;
+    outline: none;
+    color: aliceblue;
+    font-size: 20px;
+    border-radius: 8px;
+    text-align: center;
 }
 
 .navul {

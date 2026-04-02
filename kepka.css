@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Jura:wght@300..700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    padding:0;
+    margin:0;
+    font-family: "Jura", sans-serif;
+}
+
+header {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width:100%;
+    padding: 20px 20px;
+}
+
+.logo {
+    width: 10%;
+}
+
+.logoimg {
+    width:30%;
+    height: auto;
+}
+
+.search {
+    background-color: #1F1F1F;
+    display: flex;
+    align-items: center;
+    width: 70%;
+    justify-content: space-between;
+}
+
+.searchimg {
+width: 50px;
+height: auto;
+}
+
+input {
+    background-color: #1F1F1F;
+    width:60%;
+    height: 50px;
+    border: none;
+    outline: none;
+    color: aliceblue;
+    font-size: 20px;
+    border-radius: 8px;
+}
+
+.navul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 10px;
+    flex-direction: column;
+    margin-right: 20px;
+}
+
+.nava {
+
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.nava:hover {
+    color:white;
+    text-decoration: underline;
+}
+
+main {
+    min-height: 70vh;
+    background-color: #272727;
+}
+
+.lock {
+    padding: 2% 5%;
+}
+
+h1 {
+    color: white;
+
+
+}
+
+h2 {
+    color:white;
+    font-size:40px;
+    text-align: center;
+}
+
+p {
+     color:white;
+    font-size:30px;
+    text-align: center;
+    line-height: 45px;
+}
+h1::first-letter {
+    font-size: 50px;
+    color:red;
+}
+
+.slick-slider {
+    display: flex !important;
+    align-items: center;
+
+}
+
+.carousel__item {
+    display: flex !important;
+    flex-direction: column;
+    margin-right: 20px;
+}
+
+.image {
+    width: 400px;
+    height: 400px;
+}
+
+button {
+    width: 250px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    background-color: black;
+}
+
+.arrow {
+    width: 50%;
+}
+
+
+footer {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width:100%;
+    padding: 20px 0;
+}
+
+.conteiner {
+    padding:30px;
+}
+main {
+    min-height: 85vh;
+}
+
+.conteiner1 {
+    display: flex;
+    color: white;
+    align-items: center;
+}
+
+.logof {
+    width: 10%;
+}
+
+.logofimg {
+    width:30%;
+    height: auto;
+}
+
+.icons {
+    display: flex;
+    
+
+}
+
+.tgimg, .vkimg, .ttimg {
+    height: 50px;
+    width: 50px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+
+

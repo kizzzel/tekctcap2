@@ -236,7 +236,78 @@ h2 {
     font-size: 22px;
 }
 
+@media (min-width:320px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+    }
 
+    .logoimg {
+        width:80%;
+    }
+    .search {
+        width:80%;
+
+    }
+
+    .searchimg {
+        width:35px;
+    }
+
+    .input {
+        height: 35px;
+        width: 200px;
+    }
+
+    .info {
+        margin: 0;
+        padding: 0;
+    }
+
+    .info1 {
+        flex-direction: column;
+    }
+
+    .infoimg {
+    width: 300px;
+    height: 300px;
+    padding-top: 10px;
+    }
+
+
+    .infoul {
+        font-size: 20px;
+        line-height: 30px;
+         padding-left: 20px;
+         text-align: center;
+    }
+
+    .conteiner {
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 30px;
+        padding-bottom: 30px;
+
+    }
+
+
+    .logofimg {
+    width:70%;
+    height: auto;
+    }
+
+
+
+
+
+
+}
 
 
 
